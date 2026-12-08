@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="Screenshot 2026-11-04 124539" src="https://github.com/user-attachments/assets/3957a2c7-3fcf-48e9-b947-dd0bf2b2b82f" /># EXP-3-Adder-sub
+ ###EXP-3-Adder-sub
 ## Design and Verification of Half Adder and Half Subtractor
 ### Aim
 To design and verify basic one-bit arithmetic circuits using Verilog HDL.
